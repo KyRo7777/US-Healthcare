@@ -2,8 +2,8 @@
 
 An Excel analysis of 55,500 US hospital admissions from May 2019 to May 2024. Power Query cleans the data, pivot tables and formulas test it, and a dashboard with slicers shows the results.
 
-**Tools:** Excel, Power Query, pivot tables, slicers, live formulas in the layout of the Analysis ToolPak tests
-**Data:** [Healthcare Dataset (Kaggle, prasad22)](https://www.kaggle.com/datasets/prasad22/healthcare-dataset), synthetic, in [`data/healthcare_dataset.csv`](data/healthcare_dataset.csv)
+**Tools:** Excel, Power Query, pivot tables, slicers, live formulas in the layout of the Analysis ToolPak tests  
+**Data:** [Healthcare Dataset (Kaggle, prasad22)](https://www.kaggle.com/datasets/prasad22/healthcare-dataset), synthetic, in [`data/healthcare_dataset.csv`](data/healthcare_dataset.csv)  
 **Workbook:** [`Healthcare_Analysis.xlsx`](Healthcare_Analysis.xlsx)
 
 ![Dashboard of the Healthcare_Analysis workbook: six KPI cards, five slicers, the monthly admissions trend, revenue by insurer, admissions by condition and by test result, and a table of the gaps between groups](images/dashboard.png)
@@ -32,7 +32,7 @@ An Excel analysis of 55,500 US hospital admissions from May 2019 to May 2024. Po
 ## How the workbook works
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["data/healthcare_dataset.csv<br/>55,500 rows × 15 columns"] --> B["Power Query: Raw<br/>typed columns"]
     B --> C["Power Query: Clean<br/>fix names, remove repeats,<br/>round bills, add 13 columns"]
     C --> D["Clean table<br/>54,966 rows × 28 columns"]
