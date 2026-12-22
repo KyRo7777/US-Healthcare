@@ -96,7 +96,7 @@ With **Cancer** and **2021** selected, the cards show 1,728 admissions, $43.9 m 
 
 ### Pivots: is any group different?
 
-The bar charts start at $24,500 so the small gaps can be seen. Even then, the six conditions are within $653 of each other.
+The average-bill chart starts at $24,500 so the small gaps can be seen. Even then, the six conditions are within $653 of each other.
 
 ![Pivot table of admissions, average bill, stay and age by condition, next to a bar chart of average bill by condition](images/pivots_condition.png)
 
@@ -238,7 +238,7 @@ Flat histograms of age, bill and length of stay, a scatter of age against bill w
 
 | Hypothesis | Test | Result |
 |---|---|---|
-| H₀: average bill is the same across the 6 conditions | One-way ANOVA | p ≈ 0.047, but the gap is only $25,206 (Cancer) to $25,859 (Obesity), about 2.5%. Statistically borderline, **practically irrelevant** |
+| H₀: average bill is the same across the 6 conditions | One-way ANOVA | p ≈ 0.047, but the gap is only $25,206 (Cancer) to $25,859 (Obesity), about 2.6%. Statistically borderline, **practically irrelevant** |
 | H₀: test result is independent of condition | Chi-square (`CHISQ.TEST`) | p = 0.21. **Fail to reject:** no relationship |
 | H₀: LOS is the same for Emergency vs Elective | t-test | 15.58 vs 15.51 days. No difference |
 | H₀: Age and bill are uncorrelated | `CORREL` | r = −0.003. No relationship |
@@ -258,9 +258,9 @@ Flat histograms of age, bill and length of stay, a scatter of age against bill w
 ## 7. Recommendations
 
 1. **Fix data capture first:** dedupe at source, block negative bills unless they are coded as refunds, and standardise names.
-2. **Don't make pricing or insurer decisions from this data.** No group differs by more than ~2.5%.
+2. **Don't make pricing or insurer decisions from this data.** No group differs by more than about 2.6%.
 3. **Add the fields that would make the analysis actionable:** diagnosis codes (ICD), procedure codes, readmission flag, cost (not only billing), payer-paid amount and real hospital IDs.
-4. **Monitor capacity:** about 11k admissions a year with a stable 15.5-day stay gives a predictable bed-day demand (~470 beds occupied on average) for planning. The workbook computes about 465.
+4. **Monitor capacity:** about 11k admissions a year with a stable 15.5-day stay gives a predictable bed-day demand (about 465 beds occupied on an average day) for planning.
 5. **Reuse the dashboard** as a template. It will become insightful once it's connected to real data.
 
 ## License
